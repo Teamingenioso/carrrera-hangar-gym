@@ -184,19 +184,6 @@ ol.steps p{margin:0;color:var(--dim);font-size:.93rem}
 .tabbtn{cursor:pointer}
 .tabbtn:focus-visible,.dl:focus-visible,.view:focus-visible,.sub button:focus-visible{outline:3px solid var(--white);outline-offset:2px}
 .pane[hidden]{display:none}
-/* Videos */
-#tab-videos .vwrap{padding-block:28px 40px}
-#tab-videos .vh{margin:0 0 6px;font-size:clamp(1.6rem,5vw,2.4rem)}
-#tab-videos .vs{margin:0 0 22px;color:var(--dim);max-width:56ch}
-#tab-videos .vg{display:grid;grid-template-columns:repeat(2,minmax(0,380px));gap:22px;justify-content:center}
-@media(max-width:780px){#tab-videos .vg{grid-template-columns:minmax(0,380px)}}
-#tab-videos .vc{background:var(--raise);border:1px solid var(--faint);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
-#tab-videos .vc video{width:100%;aspect-ratio:9/16;background:#000;display:block;object-fit:cover}
-#tab-videos .vb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px}
-#tab-videos .vl{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--yellow);font-weight:700}
-#tab-videos .vcap{margin:0;color:var(--dim);line-height:1.5;font-size:.92rem;white-space:pre-line}
-#tab-videos .vcopy{align-self:flex-start;border-radius:999px;padding:10px 18px;font:700 13px var(--font);border:1px solid var(--yellow);background:var(--yellow);color:var(--black);cursor:pointer}
-
 /* Guiones de RPs */
 .tseg{position:relative;display:inline-flex;gap:4px;margin-top:26px;padding:5px;border:1px solid var(--faint);border-radius:999px;background:var(--raise);isolation:isolate}
 .tseg button{position:relative;z-index:1;font:inherit;font-weight:800;font-size:1rem;border:0;border-radius:999px;background:transparent;color:var(--yellow);padding:11px 22px;cursor:pointer;transition:color .35s,transform .2s}
@@ -936,7 +923,6 @@ header.top nav.tabs.hm .tabfold .tabbtn{transform:translate(0,-22px) scale(.5) r
       <button class="tabbtn" role="tab" type="button" data-tab="guiones" aria-selected="false"><i aria-hidden="true">🎬</i><b>Guiones</b><small>Tus 2 propuestas</small></button>
       <button class="tabbtn" role="tab" type="button" data-tab="moodboard" aria-selected="false"><i aria-hidden="true">🖼️</i><b>Moodboard</b><small>Cómo se ve al grabar</small></button>
       <button class="tabbtn" role="tab" type="button" data-tab="premios" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" focusable="false"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></i><b>Ganadores</b><small>Quién se llevó el premio</small></button>
-      <button class="tabbtn" role="tab" type="button" data-tab="videos" aria-selected="false"><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" focusable="false"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></i><b>Videos</b><small>After movie y entrevista</small></button>
       <button class="tabbtn" role="tab" type="button" data-tab="calendario" aria-selected="false"><i aria-hidden="true">📅</i><b>Calendario</b><small>Quién ya cumplió</small></button>
       </div>
     </nav>
@@ -1464,19 +1450,6 @@ countdown();
 </div>
 <div class="pane" id="tab-premios" role="tabpanel" hidden><iframe id="premios-frame" title="Ganadores Carrera Hangar" scrolling="no"></iframe></div>
 
-<div class="pane" id="tab-videos" role="tabpanel" hidden><div class="wrap vwrap"><h2 class="vh">Carrera Hangar 2026, así se vivió</h2><p class="vs">El after movie y la entrevista de la carrera del 22 de noviembre.</p>
-<div class="vg">
-<article class="vc"><video controls playsinline preload="none" poster="../afterhangar/after-movie.jpg" src="../afterhangar/after-movie.mp4"></video><div class="vb"><span class="vl">After movie</span><p class="vcap" id="vcap1">Esto pasó el 22 de noviembre en Hangar 🏃‍♂️🔥
-Hubo nervios antes de la salida 😬 Hubo risas en el camino 😂 Y hubo abrazos en la meta 🤗
-Cada quien corrió por algo distinto, pero todos llegamos juntos 💛
-¿Te encontraste en el video? Cuéntanos en los comentarios 👇
-#CarreraHangar #AgarraVuelo #HangarGym</p><button type="button" class="vcopy" data-vcap="vcap1">Copiar caption</button></div></article>
-<article class="vc"><video controls playsinline preload="none" poster="../afterhangar/entrevista.jpg" src="../afterhangar/entrevista.mp4"></video><div class="vb"><span class="vl">Entrevista</span><p class="vcap" id="vcap2">Alguien del staff nos cuenta cómo se vivió la carrera desde adentro 🎤
-Lo que nadie ve antes de que suene la salida 👀
-Míralo completo y dinos en los comentarios: ¿con quién corriste este año? 👇💛
-#CarreraHangar #AgarraVuelo #HangarGym</p><button type="button" class="vcopy" data-vcap="vcap2">Copiar caption</button></div></article>
-</div></div></div>
-
 <footer class="wrap made">
   <p>Hecho por</p>
   <a href="https://www.instagram.com/ingeniosomx/" target="_blank" rel="noopener" aria-label="Ingenioso en Instagram"><svg class="logo" viewBox="0 0 183.53 36.97" fill="#ffffff" role="img" aria-label="Ingenioso"><path d="M57.11,9.31l-2.35,16.74c-1.05,7.48-5.57,10.92-12.82,10.92-3.81,0-7.38-.93-9.48-2.76l2.91-4.18c1.52,1.38,4.2,2.28,6.78,2.28,4.11,0,6.17-1.87,6.67-5.49l.12-.86c-1.77,1.68-4.09,2.5-6.7,2.5-5.57,0-9.51-3.85-8.69-9.72.82-5.87,5.85-9.72,11.42-9.72,2.8,0,4.99.94,6.25,2.88l.36-2.58h5.53ZM50.03,18.73c.42-2.95-1.51-4.93-4.58-4.93s-5.58,1.98-6,4.93c-.42,2.95,1.55,4.93,4.61,4.93s5.55-1.98,5.96-4.93"/><path d="M79.09,21.11h-15.21c.21,2.5,2.12,4.03,5.19,4.03,2.13,0,3.75-.63,5.32-1.94l2.63,3.36c-2.17,2.13-5.13,3.25-8.75,3.25-6.95,0-10.86-4.37-10.02-10.35.85-6.02,6.05-10.36,12.18-10.36s9.9,3.97,8.99,10.43c-.06.44-.23,1.08-.33,1.57M64.29,17.71h9.9c-.05-2.54-1.73-4.19-4.34-4.19s-4.78,1.61-5.56,4.19"/><path d="M94.62,9.11c-2.72,0-5.21.93-7.03,2.65l.33-2.35h-5.57l-2.83,20.11h5.83l1.4-9.94c.52-3.7,2.78-5.42,5.58-5.42,2.58,0,3.86,1.49,3.4,4.75l-1.49,10.61h3.67s.08,0,.13,0c1.14-.05,2.08-.88,2.3-1.97.02-.09.03-.18.04-.27l1.3-9.27c.86-6.13-2.34-8.9-7.08-8.9"/><path d="M24.19,9.11c-2.73,0-5.21.93-7.03,2.65l.33-2.35h-5.57l-2.83,20.11h5.83l1.4-9.94c.52-3.7,2.78-5.42,5.58-5.42,2.58,0,3.86,1.49,3.4,4.75l-1.49,10.61h3.67s.09,0,.13,0c1.14-.05,2.08-.88,2.3-1.97.02-.09.03-.18.04-.27l1.3-9.27c.86-6.13-2.34-8.9-7.08-8.9"/><path d="M111.98,19.46c.85-6.06,6.13-10.36,12.51-10.36s10.42,4.3,9.57,10.36c-.85,6.06-6.09,10.35-12.48,10.35s-10.46-4.3-9.61-10.35M128.16,19.46c.49-3.48-1.42-5.57-4.34-5.57s-5.45,2.09-5.94,5.57c-.49,3.48,1.46,5.57,4.38,5.57s5.41-2.09,5.9-5.57"/><path d="M133.71,27.64l2.53-4.19c1.63,1.16,4.25,1.94,6.71,1.94,2.69,0,3.8-.71,3.96-1.83.46-3.29-12.16.08-11.03-7.96.54-3.81,4.35-6.51,10.22-6.51,2.76,0,5.74.64,7.49,1.76l-2.53,4.15c-1.82-1.12-3.75-1.49-5.58-1.49-2.61,0-3.85.83-4,1.87-.48,3.44,12.13.12,11.02,8.04-.52,3.74-4.38,6.39-10.39,6.39-3.4,0-6.7-.93-8.4-2.17"/><path d="M154.39,19.46c.85-6.06,6.13-10.36,12.51-10.36s10.42,4.3,9.57,10.36-6.09,10.35-12.48,10.35-10.46-4.3-9.6-10.35M170.57,19.46c.49-3.48-1.42-5.57-4.34-5.57s-5.45,2.09-5.94,5.57c-.49,3.48,1.46,5.57,4.38,5.57s5.41-2.09,5.9-5.57"/><path d="M2.53,29.42h0c-1.61,0-2.73-1.31-2.51-2.91l2.01-14.28c.23-1.61,1.71-2.92,3.32-2.92h2.91l-2.42,17.2c-.23,1.61-1.72,2.91-3.32,2.91"/><path d="M9.47,3.25c0,1.8-1.46,3.25-3.25,3.25s-3.25-1.46-3.25-3.25S4.42,0,6.22,0s3.25,1.46,3.25,3.25"/><path d="M105.89,29.42h0c-1.61,0-2.73-1.31-2.5-2.91l2.01-14.28c.23-1.61,1.72-2.91,3.32-2.91h2.92l-2.42,17.2c-.23,1.61-1.71,2.91-3.32,2.91"/><path d="M112.83,3.25c0,1.8-1.46,3.25-3.25,3.25s-3.25-1.46-3.25-3.25S107.78,0,109.58,0s3.25,1.46,3.25,3.25"/><path d="M178.94,7.33c-.17-.09-.43-.17-.78-.26s-.57-.16-.66-.24c-.07-.06-.11-.13-.11-.22,0-.09.04-.17.11-.22.12-.09.28-.13.49-.13s.36.04.46.12c.1.08.17.21.2.4l.72-.03c-.01-.33-.13-.59-.36-.79-.23-.2-.56-.3-1.01-.3-.27,0-.51.04-.71.12-.19.08-.34.2-.44.36-.1.16-.15.33-.15.51,0,.28.11.52.33.72.16.14.43.26.81.35.3.08.5.13.58.16.12.04.21.1.26.16.05.06.07.13.07.22,0,.13-.06.25-.18.34-.12.1-.29.15-.53.15-.22,0-.39-.06-.52-.17-.13-.11-.22-.28-.26-.52l-.7.07c.05.4.19.7.43.91.24.21.59.31,1.04.31.31,0,.57-.04.78-.13.21-.09.37-.22.48-.4.11-.18.17-.37.17-.58,0-.23-.05-.41-.14-.57-.1-.15-.23-.28-.4-.36"/><polygon points="182.44 5.73 181.8 8.17 181.15 5.73 180.07 5.73 180.07 9.31 180.74 9.31 180.74 6.49 181.45 9.31 182.15 9.31 182.86 6.49 182.86 9.31 183.53 9.31 183.53 5.73 182.44 5.73"/></svg></a>
@@ -1871,16 +1844,15 @@ if('IntersectionObserver' in window){
 // Pestañas
 const pbrief=document.getElementById('tab-brief'),pg=document.getElementById('tab-guiones'),pb=document.getElementById('p-brief'),pm=document.getElementById('p-mood');
 const tabs=[...document.querySelectorAll('.tabbtn')];
-const KEYS=['inicio','brief','guiones','moodboard','premios','videos','calendario'];const pv=document.getElementById('tab-videos');const pin=document.getElementById('tab-inicio');const pp=document.getElementById('tab-premios');const pcal=document.getElementById('tab-calendario');
+const KEYS=['inicio','brief','guiones','moodboard','premios','calendario'];const pin=document.getElementById('tab-inicio');const pp=document.getElementById('tab-premios');const pcal=document.getElementById('tab-calendario');
 function showTab(k,push){
   if(!KEYS.includes(k))k='inicio';
-  pin.hidden=k!=='inicio';pbrief.hidden=k==='inicio'||k==='guiones'||k==='premios'||k==='videos'||k==='calendario';pcal.hidden=k!=='calendario';pg.hidden=k!=='guiones';pp.hidden=k!=='premios';pv.hidden=k!=='videos';pb.hidden=k!=='brief';pm.hidden=k!=='moodboard';
+  pin.hidden=k!=='inicio';pbrief.hidden=k==='inicio'||k==='guiones'||k==='premios'||k==='calendario';pcal.hidden=k!=='calendario';pg.hidden=k!=='guiones';pp.hidden=k!=='premios';pb.hidden=k!=='brief';pm.hidden=k!=='moodboard';
   if(k==='premios'){var pf=document.getElementById('premios-frame');if(pf&&!pf.dataset.ok){pf.dataset.ok=1;pf.srcdoc=new TextDecoder().decode(Uint8Array.from(atob(PREMIOS_B64),function(c){return c.charCodeAt(0)}))}}
   tabs.forEach(t=>{const on=t.dataset.tab===k;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});if(window.tabsSync)window.tabsSync(k);
   document.querySelectorAll('video').forEach(v=>v.pause());
   if(push){if(location.hash.slice(1)!==k){try{history.pushState(null,'','#'+k)}catch(e){}}const h=document.querySelector('header.top');window.scrollTo(0,h?h.offsetTop:0)}
 }
-document.querySelectorAll('.vcopy').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.dataset.vcap),tx=el.innerText;function ok(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar caption'},1600)}function sel(){var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(tx).then(ok,sel)}else sel()})});
 window.addEventListener('message',function(e){var pf=document.getElementById('premios-frame');if(pf&&e.source===pf.contentWindow&&e.data&&e.data.premiosH)pf.style.height=e.data.premiosH+'px'});
 tabs.forEach(t=>t.addEventListener('click',()=>showTab(t.dataset.tab,true)));
 window.addEventListener('hashchange',()=>showTab(location.hash.slice(1)));
@@ -2062,7 +2034,7 @@ document.getElementById('tab-inicio').addEventListener('click',function(e){var b
 /* Menú plegable: la casita siempre a la vista; las demás pestañas salen al tocar */
 (function(){var nav=document.getElementById('tabsnav');if(!nav)return;
 var cur=document.getElementById('tabcur'),curT=document.getElementById('tabcurT'),home=nav.querySelector('.tabbtn.home'),fold=document.getElementById('tabfold'),items=[].slice.call(fold.querySelectorAll('.tabbtn')),scrim=document.createElement('div');scrim.id='tabscrim';document.body.appendChild(scrim);
-var NAMES={inicio:'Inicio',brief:'Brief',guiones:'Guiones',moodboard:'Moodboard',premios:'Ganadores',videos:'Videos',calendario:'Calendario'},timer=null;
+var NAMES={inicio:'Inicio',brief:'Brief',guiones:'Guiones',moodboard:'Moodboard',premios:'Ganadores',calendario:'Calendario'},timer=null;
 items.forEach(function(b,i){b.style.setProperty('--k',i);b.tabIndex=-1});
 function setOpen(o){nav.classList.toggle('open',o);scrim.classList.toggle('on',o);cur.setAttribute('aria-expanded',o);home.setAttribute('aria-expanded',o);items.forEach(function(b){b.tabIndex=o?0:-1})}
 window.tabsSync=function(k){cur.hidden=k==='inicio';curT.textContent=NAMES[k]||''};
